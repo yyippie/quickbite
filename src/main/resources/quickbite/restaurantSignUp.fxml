@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="quickbite.RestaurantSignUpController">
+   <children>
+      <HBox prefHeight="30.0" prefWidth="600.0">
+         <children>
+            <Button fx:id="backButton" mnemonicParsing="false" onAction="#handleBackButton" text="Back" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="60.0" prefWidth="600.0">
+         <children>
+            <Label text="Restaurant Creation" underline="true">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0">
+         <children>
+            <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Enter Name: " />
+            <TextField fx:id="nameTextField" prefWidth="150.0" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="20.0" prefWidth="600.0">
+         <children>
+            <Label alignment="CENTER" prefWidth="150.0" text="Enter Description: " />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+         <children>
+            <TextArea fx:id="descriptionTextArea" prefHeight="100.0" prefWidth="499.0" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0">
+         <children>
+            <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Tax Rate: " />
+            <Spinner fx:id="taxSpinner" editable="true" prefWidth="150.0" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0">
+         <children>
+            <Button fx:id="signUpButton" mnemonicParsing="false" onAction="#handleSignUpButton" prefWidth="100.0" text="Sign Up" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="42.0" prefWidth="600.0">
+         <children>
+            <Label fx:id="invalidSignupLabel" textFill="RED" />
+         </children>
+      </HBox>
+   </children>
+</VBox>
