@@ -68,6 +68,14 @@ public class OrderFileHandler {
                     e.printStackTrace();
                 }
             }
+            else {
+                try {
+                    Files.createDirectories(filePath.getParent());
+                    Files.createFile(filePath);
+                } catch (Exception e) {
+                    e.printStackTrace();
+            }
+            }
         }
         return order;
     }

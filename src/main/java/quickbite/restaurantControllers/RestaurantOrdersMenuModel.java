@@ -3,7 +3,6 @@ package quickbite.restaurantControllers;
 import java.util.ArrayList;
 
 import javafx.collections.FXCollections;
-import javafx.collections.ObservableArray;
 import javafx.collections.ObservableList;
 import quickbite.orders.Order;
 import quickbite.orders.OrderCreator;
@@ -73,6 +72,14 @@ public class RestaurantOrdersMenuModel {
 
     public void saveCurrentOrder() {
         currentOrder.saveOrder();
+    }
+
+    public int getCurrentOrderIndex() {
+        return currentOrderIndex; 
+    }
+
+    public int getTotalOrders() {
+        return orders.size();
     }
 
 }

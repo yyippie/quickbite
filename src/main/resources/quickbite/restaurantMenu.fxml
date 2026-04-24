@@ -59,7 +59,25 @@
       </HBox>
       <HBox alignment="CENTER" prefHeight="40.0" prefWidth="600.0">
          <children>
-            <Button fx:id="ordersButton" mnemonicParsing="false" onAction="#handleOrdersButton" prefWidth="100.0" text="Orders" />
+            <Button fx:id="pendingOrdersButton" mnemonicParsing="false" onAction="#handlePendingOrdersButton" prefWidth="120.0" text="Pending Orders">
+               <HBox.margin>
+                  <Insets left="5.0" right="5.0" />
+               </HBox.margin></Button>
+            <Button fx:id="pendingOrdersButton1" mnemonicParsing="false" onAction="#handlePendingOrdersButton" prefWidth="120.0" text="Preparing Orders">
+               <HBox.margin>
+                  <Insets left="5.0" right="5.0" />
+               </HBox.margin>
+            </Button>
+            <Button fx:id="pendingOrdersButton2" mnemonicParsing="false" onAction="#handlePendingOrdersButton" prefWidth="120.0" text="Completed Orders">
+               <HBox.margin>
+                  <Insets left="5.0" right="5.0" />
+               </HBox.margin>
+            </Button>
+            <Button fx:id="pendingOrdersButton3" mnemonicParsing="false" onAction="#handlePendingOrdersButton" prefWidth="120.0" text="Cancelled Orders">
+               <HBox.margin>
+                  <Insets left="5.0" right="5.0" />
+               </HBox.margin>
+            </Button>
          </children>
       </HBox>
       <HBox alignment="CENTER" prefHeight="40.0" prefWidth="600.0">

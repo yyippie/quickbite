@@ -3,7 +3,7 @@ package quickbite.orders;
 public enum OrderType {
     PENDING("Pending"),
     PREPARING("Preparing"),
-    READY("Ready"),
+    COMPLETED("Completed"),
     CANCELLED("Cancelled");
 
     private final String name;

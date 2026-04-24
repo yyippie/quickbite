@@ -10,6 +10,7 @@ import javafx.scene.control.TextField;
 import quickbite.LoginController;
 import quickbite.Main;
 import quickbite.UserType;
+import quickbite.orders.OrderType;
 import quickbite.restaurant.Restaurant;
 
 public class RestaurantMenuController {
@@ -67,6 +68,38 @@ public class RestaurantMenuController {
     @FXML
     public void handleOrdersButton() throws IOException {
         throw new UnsupportedOperationException("Orders button not implemented yet");
+    }
+
+    @FXML
+    public void handlePendingOrdersButton() throws IOException {
+        FXMLLoader loader = Main.setRootWithLoader("restaurantOrdersMenu");
+        RestaurantOrdersMenuController controller = loader.getController();
+        controller.chooseOrderType(restaurant, OrderType.PENDING);
+        Main.setTitle("QuickBite: Pending Orders: " + restaurant.getName());
+    }
+
+    @FXML
+    public void handlePreparingOrdersButton() throws IOException {
+        FXMLLoader loader = Main.setRootWithLoader("restaurantOrdersMenu");
+        RestaurantOrdersMenuController controller = loader.getController();
+        controller.chooseOrderType(restaurant, OrderType.PREPARING);
+        Main.setTitle("QuickBite: Preparing Orders: " + restaurant.getName());
+    }
+
+    @FXML
+    public void handleCompletedOrdersButton() throws IOException {
+        FXMLLoader loader = Main.setRootWithLoader("restaurantOrdersMenu");
+        RestaurantOrdersMenuController controller = loader.getController();
+        controller.chooseOrderType(restaurant, OrderType.COMPLETED);
+        Main.setTitle("QuickBite: Completed Orders: " + restaurant.getName());
+    }
+
+    @FXML
+    public void handleCancelledOrdersButton() throws IOException {
+        FXMLLoader loader = Main.setRootWithLoader("restaurantOrdersMenu");
+        RestaurantOrdersMenuController controller = loader.getController();
+        controller.chooseOrderType(restaurant, OrderType.CANCELLED);
+        Main.setTitle("QuickBite: Cancelled Orders: " + restaurant.getName());
     }
 
     @FXML
