@@ -1,4 +1,4 @@
-package quickbite.restaurant;
+package quickbite.restaurant.menu;
 
 import java.io.BufferedReader;
 import java.io.BufferedWriter;

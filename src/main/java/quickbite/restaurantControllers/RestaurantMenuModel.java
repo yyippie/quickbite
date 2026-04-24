@@ -1,4 +1,4 @@
-package quickbite;
+package quickbite.restaurantControllers;
 
 import quickbite.restaurant.Restaurant;
 
@@ -28,4 +28,6 @@ public class RestaurantMenuModel {
     public void saveRestaurant() {
         restaurant.saveRestaurant();
     }
+
+    
 }

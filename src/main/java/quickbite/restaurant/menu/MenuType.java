@@ -1,4 +1,4 @@
-package quickbite.restaurant;
+package quickbite.restaurant.menu;
 
 public enum MenuType {
     APPETIZER("Appetizer"),

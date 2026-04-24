@@ -1,4 +1,4 @@
-package quickbite;
+package quickbite.restaurantControllers;
 
 import java.io.IOException;
 
@@ -7,6 +7,9 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.control.Button;
 import javafx.scene.control.TextArea;
 import javafx.scene.control.TextField;
+import quickbite.LoginController;
+import quickbite.Main;
+import quickbite.UserType;
 import quickbite.restaurant.Restaurant;
 
 public class RestaurantMenuController {

@@ -1,4 +1,4 @@
-package quickbite;
+package quickbite.restaurantControllers;
 
 import java.io.IOException;
 
@@ -9,6 +9,7 @@ import javafx.scene.control.Spinner;
 import javafx.scene.control.TextArea;
 import javafx.scene.control.TextField;
 import javafx.scene.control.SpinnerValueFactory.DoubleSpinnerValueFactory;
+import quickbite.Main;
 import quickbite.restaurant.Restaurant;
 import quickbite.restaurant.RestaurantCreator;
 

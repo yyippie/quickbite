@@ -26,4 +26,13 @@ public class RestaurantCreator {
         ridm.saveFile();
         return restaurant;
     }
+
+    public Restaurant loadRestaurant(int restaurantID) {
+        Restaurant restaurant = rfh.getRestaurant(ridm.getName(restaurantID));
+        if (restaurant == null) {
+            throw new IllegalArgumentException("Restaurant with ID " + restaurantID + " does not exist.");
+        }
+        return rfh.getRestaurant(ridm.getName(restaurantID));
+    }
+
 }

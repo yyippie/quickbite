@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <content>
+      <VBox fx:id="dropdownMenu" prefHeight="400.0" prefWidth="580.0">
+         <children>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="backButton" mnemonicParsing="false" onAction="#handleBackButton" text="Back" />
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="50.0" prefWidth="580.0">
+               <children>
+                  <Label fx:id="ordersLabel" text="Orders" underline="true">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER">
+               <children>
+                  <VBox alignment="TOP_CENTER" prefWidth="500.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="35.0" prefWidth="477.0">
+                           <children>
+                              <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Customer Name: " />
+                              <Label fx:id="customerNameLabel" prefWidth="150.0" text="-" wrapText="true" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="35.0" prefWidth="477.0">
+                           <children>
+                              <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Restaurant Name: " />
+                              <Label fx:id="restaurantNameLabel" prefWidth="150.0" text="-" wrapText="true" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="35.0" prefWidth="477.0">
+                           <children>
+                              <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Order ID: " />
+                              <Label fx:id="orderIDlabel" prefWidth="150.0" text="-" wrapText="true" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" layoutX="10.0" layoutY="80.0" prefHeight="35.0" prefWidth="477.0">
+                           <children>
+                              <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Order Date: " />
+                              <Label fx:id="orderDateLabel" prefWidth="150.0" text="-" wrapText="true" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" layoutX="10.0" layoutY="112.0" prefHeight="35.0" prefWidth="477.0">
+                           <children>
+                              <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Order Status: " />
+                              <ComboBox fx:id="orderStatusComboBox" onAction="#handleOrderStatusComboBox" prefWidth="150.0" promptText="-" visibleRowCount="4" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="TOP_CENTER" prefHeight="35.0" prefWidth="500.0">
+                           <children>
+                              <TableView fx:id="orderItemsTable" prefHeight="200.0" prefWidth="450.0">
+                                 <columns>
+                                    <TableColumn fx:id="nameTableColumn" prefWidth="250.0" text="Name" />
+                                    <TableColumn fx:id="quantityTableColumn" prefWidth="100.0" text="Qty" />
+                                    <TableColumn fx:id="priceTableColumn" prefWidth="100.0" text="Price" />
+                                 </columns>
+                              </TableView>
+                           </children>
+                           <VBox.margin>
+                              <Insets bottom="10.0" />
+                           </VBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="35.0">
+                           <children>
+                              <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Subtotal: " />
+                              <Label fx:id="subTotalLabel" prefWidth="150.0" text="-" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="35.0">
+                           <children>
+                              <Label fx:id="taxAmountLabel" alignment="CENTER_RIGHT" prefWidth="150.0" text="Tax: " />
+                              <Label fx:id="taxSubTotalLabel" prefWidth="150.0" text="-" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" layoutX="10.0" layoutY="232.0" prefHeight="35.0">
+                           <children>
+                              <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Total: " />
+                              <Label fx:id="totalLabel" prefWidth="150.0" text="-" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="35.0">
+                           <children>
+                              <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Card Type: " />
+                              <Label fx:id="cardTypeLabel" prefWidth="150.0" text="-" />
+                           </children>
+                        </HBox>
+                        <HBox alignment="CENTER" prefHeight="35.0">
+                           <children>
+                              <Label alignment="CENTER_RIGHT" prefWidth="150.0" text="Card Number" />
+                              <Label fx:id="cardNumber" prefWidth="150.0" text="-" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER">
+               <children>
+                  <Label fx:id="numeratorOrderNumberLabel" text="-" />
+                  <Label text=" / " />
+                  <Label fx:id="denominatorOrderNumberLabel" text="-" />
+               </children>
+            </HBox>
+            <HBox alignment="CENTER">
+               <children>
+                  <Button fx:id="previousButton" mnemonicParsing="false" onAction="#handlePreviousButton" prefWidth="100.0" text="Previous" />
+                  <Button fx:id="saveButton" mnemonicParsing="false" onAction="#handleSaveButton" prefWidth="100.0" text="Save">
+                     <HBox.margin>
+                        <Insets left="30.0" right="30.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="nextButton" mnemonicParsing="false" onAction="#handleNextButton" prefWidth="100.0" text="Next" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>

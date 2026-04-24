@@ -3,6 +3,9 @@ package quickbite.restaurant;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 
+import quickbite.orders.Order;
+import quickbite.restaurant.menu.Menu;
+
 public class Restaurant {
     private String name;
     private boolean isOpen;
@@ -41,9 +44,9 @@ public class Restaurant {
 
     public void saveRestaurant() {
         rfh.saveRestaurant(this);
-        menu.saveMenu();
+        menu.saveMenu(); //might remove this
         ridm.editName(restaurantID, name);
-        ridm.saveFile();
+        ridm.saveFile();    
     }
     
 }

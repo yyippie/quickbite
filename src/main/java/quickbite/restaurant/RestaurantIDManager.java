@@ -20,7 +20,7 @@ public class RestaurantIDManager {
     }
 
     private HashMap<Integer, String> readFile() {
-        HashMap<Integer, String> idMap = new HashMap<>();
+        idMap = new HashMap<>();
         if (Files.exists(filePath)) {
             try (BufferedReader br = new BufferedReader(new FileReader(file))) {
                 String line;
@@ -72,6 +72,10 @@ public class RestaurantIDManager {
             }
         }
         return -1;
+    }
+
+    public String getName(int id) {
+        return idMap.getOrDefault(id, null);
     }
 
     public void editName(int id, String newName) {
